@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Analisi App Offline (Mappatore_dela)"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Max schermate:" />
+
+        <EditText
+            android:id="@+id/etMaxScreens"
+            android:layout_width="64dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:inputType="number"
+            android:text="12" />
+
+        <Button
+            android:id="@+id/btnRefreshApps"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Aggiorna lista" />
+
+        <Button
+            android:id="@+id/btnStopCrawl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="#C62828"
+            android:textColor="#FFFFFF"
+            android:text="STOP" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvAnalyzerStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="monospace"
+        android:textSize="11sp"
+        android:background="#11000000"
+        android:padding="6dp"
+        android:text="Tocca un'app per avviare la mappatura offline." />
+
+    <ListView
+        android:id="@+id/lvApps"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvAnalyzerLog"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="monospace"
+        android:textSize="10sp"
+        android:scrollbars="vertical"
+        android:background="#0D000000"
+        android:padding="6dp"
+        android:text="Log analyzer pronto." />
+
+</LinearLayout>

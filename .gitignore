@@ -1,0 +1,36 @@
+# Gradle / Android / IDE
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+app/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local CMake / NDK build trees (.a/.o up to 126 MB)
+build-android-armv8.0/
+build-worker-armv8.0/
+build-asr-armv8.0/
+
+# External model weights & temporary audio
+*.gguf
+ggml-*.bin
+*.wav
+
+# Python / test caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Device-specific UI dumps, logs & crawler state
+tools/termux_mvp/live_dumps/
+tools/decision_model/artifacts/pulled_agent_runs.jsonl
+tools/mappatore_dela/state/
+
+# OS metadata
+.DS_Store
+Thumbs.db

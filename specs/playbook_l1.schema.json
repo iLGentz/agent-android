@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aiandroid.local/schemas/playbook_l1.v1.schema.json",
+  "title": "Android Offline Agent L1 Playbook",
+  "description": "Schema per playbook statici L1 esterni (JSON, zero dipendenze YAML nell'APK) con catena di fallback selettori.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "target_packages",
+    "triggers",
+    "max_steps",
+    "requires_confirmation",
+    "steps"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]{3,64}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 240
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "default": 100
+    },
+    "target_packages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z0-9_]+)+$"
+      }
+    },
+    "triggers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["regex"],
+        "additionalProperties": false,
+        "properties": {
+          "regex": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Regex Java/Kotlin case-insensitive (Pattern.CASE_INSENSITIVE | UNICODE_CASE) con eventuali named capturing groups (?<slot>...)."
+          },
+          "slots": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "description": "Mappa nome_slot -> indice gruppo regex (1-based) per compatibilità senza named groups."
+          }
+        }
+      }
+    },
+    "requires_confirmation": {
+      "type": "boolean",
+      "description": "Se true, Process 1 mostra conferma manuale obbligatoria prima di eseguire il playbook."
+    },
+    "max_steps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "launch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "enum": ["none", "package", "view_uri", "component"]
+        },
+        "package": {
+          "type": "string"
+        },
+        "uri_template": {
+          "type": "string",
+          "description": "Supporta placeholder {{slot}} (URL-encoded con {{url:slot}})."
+        },
+        "component": {
+          "type": "string",
+          "description": "Es. com.spotify.music/.MainActivity"
+        },
+        "wait_ready_ms": {
+          "type": "integer",
+          "minimum": 200,
+          "maximum": 5000,
+          "default": 2000
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    }
+  },
+  "$defs": {
+    "step": {
+      "type": "object",
+      "required": ["id", "action"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]{2,48}$"
+        },
+        "action": {
+          "enum": ["tap", "type", "scroll", "back", "wait_ui", "l0_intent", "media_key", "assert"]
+        },
+        "selectors": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "description": "Catena ordinata di fallback: resource_id -> desc_or_text -> class_context -> relative_bounds (ultima risorsa).",
+          "items": {
+            "$ref": "#/$defs/selector"
+          }
+        },
+        "text_template": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Testo da inserire (action=type) o URI (action=l0_intent). Supporta {{slot}} e {{url:slot}}."
+        },
+        "submit_enter": {
+          "type": "boolean",
+          "default": false,
+          "description": "Per action=type: invia ACTION_IME_ENTER (API 30+) o fallback keyevent 66 se richiesto."
+        },
+        "scroll_dir": {
+          "enum": ["down", "up", "left", "right"]
+        },
+        "media_key": {
+          "enum": ["play", "pause", "toggle", "next", "prev", "stop"]
+        },
+        "wait_event_ms": {
+          "type": "integer",
+          "minimum": 200,
+          "maximum": 3500,
+          "default": 1500
+        },
+        "optional": {
+          "type": "boolean",
+          "default": false,
+          "description": "Se true e il selettore non matcha, lo step viene saltato senza errore (es. banner/popup)."
+        },
+        "on_ok": {
+          "type": "string",
+          "pattern": "^(next|done|goto:[a-z0-9_]{2,48})$",
+          "default": "next"
+        },
+        "on_fail": {
+          "type": "string",
+          "pattern": "^(abort|fallback_l2|skip|goto:[a-z0-9_]{2,48})$",
+          "default": "fallback_l2"
+        }
+      }
+    },
+    "selector": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["strategy", "value"],
+          "additionalProperties": false,
+          "properties": {
+            "strategy": { "const": "resource_id" },
+            "value": { "type": "string", "minLength": 1 },
+            "match": { "enum": ["exact", "suffix", "prefix"], "default": "suffix" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["strategy"],
+          "additionalProperties": false,
+          "anyOf": [
+            { "required": ["text"] },
+            { "required": ["desc"] }
+          ],
+          "properties": {
+            "strategy": { "const": "desc_or_text" },
+            "text": { "type": "string", "minLength": 1 },
+            "desc": { "type": "string", "minLength": 1 },
+            "match": { "enum": ["exact", "contains", "regex", "fuzzy_tokens"], "default": "contains" },
+            "ignore_case": { "type": "boolean", "default": true },
+            "resource_id_prefix": { "type": "string", "minLength": 1 },
+            "exclude_texts": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "min_y_frac": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "max_y_frac": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["strategy", "class_name"],
+          "additionalProperties": false,
+          "properties": {
+            "strategy": { "const": "class_context" },
+            "class_name": { "type": "string", "minLength": 1 },
+            "clickable": { "type": "boolean" },
+            "editable": { "type": "boolean" },
+            "checkable": { "type": "boolean" },
+            "checked": { "type": "boolean" },
+            "selected": { "type": "boolean" },
+            "scrollable": { "type": "boolean" },
+            "parent_resource_id": { "type": "string" },
+            "parent_class_name": { "type": "string" },
+            "sibling_text_contains": { "type": "string" },
+            "index_in_parent": { "type": "integer", "minimum": 0 }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["strategy", "x_frac", "y_frac"],
+          "additionalProperties": false,
+          "description": "Ultima risorsa: coordinate normalizzate [0.0..1.0] rispetto alla risoluzione schermo.",
+          "properties": {
+            "strategy": { "const": "relative_bounds" },
+            "x_frac": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "y_frac": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "tolerance": { "type": "number", "minimum": 0.01, "maximum": 0.25, "default": 0.08 }
+          }
+        }
+      ]
+    }
+  }
+}

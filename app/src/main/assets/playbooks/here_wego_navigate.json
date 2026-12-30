@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "id": "here_wego_navigate",
+  "name": "HERE WeGo — Navigazione Smart (Preferiti -> Fallback ricerca)",
+  "description": "Apre HERE WeGo, chiude guide/ricerche precedenti, cerca prima nei preferiti sotto la ricerca (Home, Casa Teresa) con match fuzzy IT/EN, poi fallback via geo: + risultato + Directions + Start.",
+  "priority": 120,
+  "target_packages": ["com.here.app.maps"],
+  "triggers": [
+    {
+      "regex": "^(?:naviga|portami|guidami|accompagnami|indicazioni|fammi\\s+arrivare|viaggi\\w*|avvia\\s+(?:la\\s+)?navigazi\\w*|avvia\\s+(?:il\\s+|un\\s+)?viaggi\\w*|navigate|directions|start\\s+navigation|take\\s+me|drive)(?:\\s+(?:verso|a|alla|allo|al|ai|alle|per|fino\\s+a|da|to))?\\s+(.+?)(?:\\s+(?:usando|con|su|da|via|in)\\s+(?:here+\\s*we\\s*go|here|organic\\s*maps|osmand|magic\\s*earth|mappe|navigatore))?$",
+      "slots": { "dest": 1 }
+    },
+    {
+      "regex": "^vai\\s+(?:verso|a|alla|allo|al|ai|alle|per|fino\\s+a|da)\\s+(.+?)(?:\\s+(?:usando|con|su|da|via|in)\\s+(?:here+\\s*we\\s*go|here|organic\\s*maps|osmand|magic\\s*earth|mappe|navigatore))?$",
+      "slots": { "dest": 1 }
+    }
+  ],
+  "requires_confirmation": false,
+  "max_steps": 8,
+  "launch": {
+    "type": "package",
+    "package": "com.here.app.maps",
+    "wait_ready_ms": 2500
+  },
+  "steps": [
+    {
+      "id": "stop_active_guidance",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "resource_id", "value": "stop_guidance_button", "match": "exact" }
+      ],
+      "wait_event_ms": 500,
+      "on_fail": "skip"
+    },
+    {
+      "id": "confirm_cancel_guidance",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "resource_id", "value": "alert_confirm_button", "match": "exact" }
+      ],
+      "wait_event_ms": 500,
+      "on_fail": "skip"
+    },
+    {
+      "id": "dismiss_previous_route",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "resource_id", "value": "dismiss_button", "match": "exact" }
+      ],
+      "wait_event_ms": 600,
+      "on_fail": "skip"
+    },
+    {
+      "id": "dismiss_nested_sheet",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "resource_id", "value": "dismiss_button", "match": "exact" }
+      ],
+      "wait_event_ms": 600,
+      "on_fail": "skip"
+    },
+    {
+      "id": "tap_saved_shortcut",
+      "action": "tap",
+      "selectors": [
+        {
+          "strategy": "desc_or_text",
+          "text": "{{dest}}",
+          "desc": "{{dest}}",
+          "match": "fuzzy_tokens",
+          "min_y_frac": 0.18,
+          "max_y_frac": 0.98,
+          "exclude_texts": ["Add place", "Aggiungi luogo", "Offline", "Where to", "Dove vuoi andare", "Search", "Cerca"]
+        }
+      ],
+      "wait_event_ms": 1800,
+      "on_fail": "goto:fallback_geo_search"
+    },
+    {
+      "id": "tap_start_guidance_saved",
+      "action": "tap",
+      "selectors": [
+        { "strategy": "resource_id", "value": "start_guidance_button", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "start_guidance_button", "desc": "start_guidance_button", "match": "contains" },
+        { "strategy": "resource_id", "value": "place_detail_get_directions_button", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Start", "desc": "Start", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Avvia", "desc": "Avvia", "match": "exact" }
+      ],
+      "wait_event_ms": 2000,
+      "on_ok": "done",
+      "on_fail": "fallback_l2"
+    },
+    {
+      "id": "fallback_geo_search",
+      "action": "l0_intent",
+      "text_template": "geo:0,0?q={{url:dest}}",
+      "wait_event_ms": 2600,
+      "on_fail": "fallback_l2"
+    },
+    {
+      "id": "tap_search_result",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        {
+          "strategy": "desc_or_text",
+          "text": "{{dest}}",
+          "desc": "{{dest}}",
+          "match": "fuzzy_tokens",
+          "resource_id_prefix": "search_result_item_"
+        },
+        {
+          "strategy": "resource_id",
+          "value": "search_result_item_0",
+          "match": "prefix"
+        }
+      ],
+      "wait_event_ms": 2200,
+      "on_fail": "skip"
+    },
+    {
+      "id": "tap_directions",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "resource_id", "value": "place_detail_get_directions_button", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Directions", "desc": "Directions", "match": "contains" },
+        { "strategy": "desc_or_text", "text": "Indicazioni", "desc": "Indicazioni", "match": "contains" }
+      ],
+      "wait_event_ms": 2500,
+      "on_fail": "skip"
+    },
+    {
+      "id": "tap_start_guidance_fallback",
+      "action": "tap",
+      "selectors": [
+        { "strategy": "resource_id", "value": "start_guidance_button", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "start_guidance_button", "desc": "start_guidance_button", "match": "contains" },
+        { "strategy": "desc_or_text", "text": "Start", "desc": "Start", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Avvia", "desc": "Avvia", "match": "exact" }
+      ],
+      "wait_event_ms": 2000,
+      "on_ok": "done",
+      "on_fail": "fallback_l2"
+    }
+  ]
+}

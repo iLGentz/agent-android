@@ -1,0 +1,12 @@
+{
+  "adb_exe": "C:\\Android\\platform-tools\\adb.exe",
+  "opencode_exe": "opencode",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "default_max_screens": 12,
+  "remote_base": "/sdcard/Android/data/com.aiandroid.agent/files",
+  "exclude_packages": [
+    "com.aiandroid.agent",
+    "com.topjohnwu.magisk",
+    "moe.shizuku.privileged.api"
+  ]
+}

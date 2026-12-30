@@ -1,0 +1,578 @@
+{"text": "avvia navigazione verso casa", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "avvuia navigazione verso casa", "label": "NAVIGATE", "group": "force_test"}
+{"text": "avvia navigaziome verso casa usando here we go", "label": "NAVIGATE", "group": "force_test"}
+{"text": "avvuia navigazione verso casa di teresa", "label": "NAVIGATE", "group": "force_test"}
+{"text": "avvia navigazione verso casa usando heree we go", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "avvia la navigazione verso casa con here we go", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "fammi arrivare a casa da here we go", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "fammi arrivare a casa", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "portami a casa", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "potrami a casa", "label": "NAVIGATE", "group": "nav_typo"}
+{"text": "portami a casa di teresa", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "portami a casa di teresa usando here we go", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "naviga verso casa", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "naviga fino a casa", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "naviga verso lavoro", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "portami al lavoro", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "portami in ufficio", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "vai al lavoro con osmand", "label": "NAVIGATE", "group": "nav_app"}
+{"text": "vai verso casa con organic maps", "label": "NAVIGATE", "group": "nav_app"}
+{"text": "portami a via Roma 10", "label": "NAVIGATE", "group": "force_test"}
+{"text": "portami a Alba", "label": "NAVIGATE", "group": "force_test"}
+{"text": "portami a Fano", "label": "NAVIGATE", "group": "nav_short"}
+{"text": "vai a Bari", "label": "NAVIGATE", "group": "nav_short"}
+{"text": "naviga verso Alba", "label": "NAVIGATE", "group": "nav_short"}
+{"text": "naviga verso via Garibaldi 24 Milano", "label": "NAVIGATE", "group": "nav_addr"}
+{"text": "portami a Piazza Unita Trieste", "label": "NAVIGATE", "group": "nav_addr"}
+{"text": "avvia navigazione verso Piazza Duomo Milano", "label": "NAVIGATE", "group": "nav_addr"}
+{"text": "navigazinoe per Milano", "label": "NAVIGATE", "group": "nav_typo"}
+{"text": "navigzione verso Roma", "label": "NAVIGATE", "group": "nav_typo"}
+{"text": "indicazioni per Torino", "label": "NAVIGATE", "group": "nav_ind"}
+{"text": "indicazioni stradali per Torino", "label": "NAVIGATE", "group": "nav_ind"}
+{"text": "indicazioni per la stazione centrale", "label": "NAVIGATE", "group": "nav_ind"}
+{"text": "indicazioni fino a Padova", "label": "NAVIGATE", "group": "nav_ind"}
+{"text": "vorrei raggiungere la stazione di Bologna", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "vorrei arrivare a Venezia", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "devo andare in aeroporto", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "devo raggiungere ospedale maggiore", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "fammi strada verso Genova", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "fammi arrivare in stazione a Verona", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "portami alla palestra usando here we go", "label": "NAVIGATE", "group": "nav_app"}
+{"text": "portami in centro a Udine", "label": "NAVIGATE", "group": "nav_city"}
+{"text": "vai a corso Italia 5 Trieste", "label": "NAVIGATE", "group": "nav_addr"}
+{"text": "vai verso viale Europa 12", "label": "NAVIGATE", "group": "nav_addr"}
+{"text": "vai alla stazione di Napoli", "label": "NAVIGATE", "group": "nav_city"}
+{"text": "vai a Bergamo con waze", "label": "NAVIGATE", "group": "nav_app"}
+{"text": "naviga verso Palermo su magic earth", "label": "NAVIGATE", "group": "nav_app"}
+{"text": "avvia percorso verso casa di marco", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "calcola percorso per Ferrara", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "traccia il percorso fino a Pisa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "navigate to Florence", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "navigate home", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "directions to work", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "directions to Milan central station", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "start navigation to Rome", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "take me home", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "drive to Verona airport", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "go to via Mazzini 8", "label": "NAVIGATE", "group": "nav_en"}
+{"text": "navga verso Trento", "label": "NAVIGATE", "group": "nav_typo"}
+{"text": "avvia navigazione per Modena con here we go", "label": "NAVIGATE", "group": "nav_app"}
+{"text": "raggiungi piazza San Marco Venezia", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "portami a casa mia", "label": "NAVIGATE", "group": "nav_home"}
+{"text": "avvia la navigazione verso Parma", "label": "NAVIGATE", "group": "nav_city"}
+{"text": "portami da luca", "label": "NAVIGATE", "group": "nav_saved"}
+{"text": "indicazioni verso casa di anna", "label": "NAVIGATE", "group": "nav_saved"}
+
+{"text": "apri spotify", "label": "APP_OPEN", "group": "app_sp"}
+{"text": "apri spotifi", "label": "APP_OPEN", "group": "app_typo"}
+{"text": "lancia spotify", "label": "APP_OPEN", "group": "app_sp"}
+{"text": "avvia spotify", "label": "APP_OPEN", "group": "app_sp"}
+{"text": "apri here we go", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "avvuia here we go", "label": "APP_OPEN", "group": "app_typo"}
+{"text": "lancia here we go", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri heree we go", "label": "APP_OPEN", "group": "app_typo"}
+{"text": "apri il navigatore", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apir navigatore", "label": "APP_OPEN", "group": "app_typo"}
+{"text": "lancia il navigatore", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri le mappe", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "lancia le mappe", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri organic maps", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri osmand", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri magic earth", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri waze", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri google maps", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri telegram", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "lanca telegram", "label": "APP_OPEN", "group": "app_typo"}
+{"text": "avvia telegram", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri whatsapp", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "lancia whatsapp", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri signal", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri messaggi", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri gli sms", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri musica", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "apri l app musica", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "apri vlc", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "lancia vlc", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "apri youtube music", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "open spotify", "label": "APP_OPEN", "group": "app_en"}
+{"text": "open maps", "label": "APP_OPEN", "group": "app_en"}
+{"text": "open telegram", "label": "APP_OPEN", "group": "app_en"}
+{"text": "launch telegram", "label": "APP_OPEN", "group": "app_en"}
+{"text": "open whatsapp", "label": "APP_OPEN", "group": "app_en"}
+{"text": "launch here we go", "label": "APP_OPEN", "group": "app_en"}
+{"text": "open music player", "label": "APP_OPEN", "group": "app_en"}
+{"text": "open messaging", "label": "APP_OPEN", "group": "app_en"}
+{"text": "apri mappe", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "avvia il navigatore", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "avvia musica", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "fammi vedere telegram", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "mostra spotify", "label": "APP_OPEN", "group": "app_sp"}
+{"text": "apri telegram x", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri il lettore musicale", "label": "APP_OPEN", "group": "app_mus"}
+{"text": "lancia mappe", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "apri la app messagi", "label": "APP_OPEN", "group": "app_typo"}
+
+{"text": "apri impostazioni", "label": "SETTINGS_OPEN", "group": "set_main"}
+{"text": "apri le impostazioni", "label": "SETTINGS_OPEN", "group": "set_main"}
+{"text": "vai alle impostazioni", "label": "SETTINGS_OPEN", "group": "set_main"}
+{"text": "mostra impostazioni", "label": "SETTINGS_OPEN", "group": "set_main"}
+{"text": "apri impostazioni wifi", "label": "SETTINGS_OPEN", "group": "set_wifi"}
+{"text": "apri impostazini wifi", "label": "SETTINGS_OPEN", "group": "set_typo"}
+{"text": "vai alle impostazioni del wi-fi", "label": "SETTINGS_OPEN", "group": "set_wifi"}
+{"text": "apri il wifi", "label": "SETTINGS_OPEN", "group": "set_wifi"}
+{"text": "apri impostazioni bluetooth", "label": "SETTINGS_OPEN", "group": "set_bt"}
+{"text": "vai alle impostazioni bluetooth", "label": "SETTINGS_OPEN", "group": "set_bt"}
+{"text": "apri bluetooth", "label": "SETTINGS_OPEN", "group": "set_bt"}
+{"text": "mostra impostazioni batteria", "label": "SETTINGS_OPEN", "group": "set_bat"}
+{"text": "impostazioni baterria", "label": "SETTINGS_OPEN", "group": "set_typo"}
+{"text": "apri impostazioni batteria", "label": "SETTINGS_OPEN", "group": "set_bat"}
+{"text": "apri impostazioni schermo", "label": "SETTINGS_OPEN", "group": "set_disp"}
+{"text": "impostazioni schermo", "label": "SETTINGS_OPEN", "group": "set_disp"}
+{"text": "impostazioni luminosita", "label": "SETTINGS_OPEN", "group": "set_disp"}
+{"text": "apri impostazioni display", "label": "SETTINGS_OPEN", "group": "set_disp"}
+{"text": "apri impostazioni posizione", "label": "SETTINGS_OPEN", "group": "set_loc"}
+{"text": "apri impostazioni gps", "label": "SETTINGS_OPEN", "group": "set_loc"}
+{"text": "apri posizione", "label": "SETTINGS_OPEN", "group": "set_loc"}
+{"text": "impostazioni audio", "label": "SETTINGS_OPEN", "group": "set_snd"}
+{"text": "apri impostazioni suono", "label": "SETTINGS_OPEN", "group": "set_snd"}
+{"text": "impostazioni suoni e volume", "label": "SETTINGS_OPEN", "group": "set_snd"}
+{"text": "apri impostazioni app", "label": "SETTINGS_OPEN", "group": "set_apps"}
+{"text": "impostazioni applicazioni", "label": "SETTINGS_OPEN", "group": "set_apps"}
+{"text": "apri impostazioni modalita aereo", "label": "SETTINGS_OPEN", "group": "set_air"}
+{"text": "impostazioni non disturbare", "label": "SETTINGS_OPEN", "group": "set_dnd"}
+{"text": "mostra menu impostazioni", "label": "SETTINGS_OPEN", "group": "set_main"}
+{"text": "mostra impostazioni di rete", "label": "SETTINGS_OPEN", "group": "set_wifi"}
+{"text": "vai a impostazioni audio", "label": "SETTINGS_OPEN", "group": "set_snd"}
+{"text": "vai a impostazioni display", "label": "SETTINGS_OPEN", "group": "set_disp"}
+{"text": "apri pannello wifi", "label": "SETTINGS_OPEN", "group": "set_wifi"}
+{"text": "apri pannello bluetooth", "label": "SETTINGS_OPEN", "group": "set_bt"}
+{"text": "open settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "open wifi settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "open bluetooth settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "open display settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "open battery settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "open location settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "open sound settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "show app settings", "label": "SETTINGS_OPEN", "group": "set_en"}
+{"text": "impostazioni sistema", "label": "SETTINGS_OPEN", "group": "set_main"}
+{"text": "apir impostazioni bluetooth", "label": "SETTINGS_OPEN", "group": "set_typo"}
+{"text": "vai a impostazioni schermo", "label": "SETTINGS_OPEN", "group": "set_disp"}
+{"text": "mostrami le impostazioni batteria", "label": "SETTINGS_OPEN", "group": "set_bat"}
+
+{"text": "accendi il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "accendi wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "accnedi wifi", "label": "SETTINGS_TOGGLE", "group": "tog_typo"}
+{"text": "attiva il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "attiva wi-fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "attvia il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_typo"}
+{"text": "abilita wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "abilita il wi-fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "metti il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "spegni il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "spegni wi-fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "disattiva wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "disattiva il wi-fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "disabilita wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "togli il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "stacca il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "spengi wifi", "label": "SETTINGS_TOGGLE", "group": "tog_typo"}
+{"text": "accendi il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "accendi bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "attiva bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "attiva il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "abilita bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "abilita il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "metti il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_on"}
+{"text": "spegni il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "spegni bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "spegnii bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_typo"}
+{"text": "disattiva bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "disatttiva bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_typo"}
+{"text": "disabilita il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "togli il bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "stacca bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "turn on wifi", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "turn off wifi", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "enable wifi", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "disable wifi", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "turn on bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "turn off bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "enable bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "disable bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_en"}
+{"text": "accendi subito il wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "spegni subito bluetooth", "label": "SETTINGS_TOGGLE", "group": "tog_bt_off"}
+{"text": "attiva rete wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "disattiva rete wifi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "accnedi il blutooth", "label": "SETTINGS_TOGGLE", "group": "tog_typo"}
+{"text": "disabilita wi fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+{"text": "attiva wi fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_on"}
+{"text": "stacca wi fi", "label": "SETTINGS_TOGGLE", "group": "tog_wf_off"}
+
+{"text": "metti in pausa", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "metti in pasua", "label": "MEDIA_CTRL", "group": "med_typo"}
+{"text": "pausa", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "pausa musica", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "metti in pausa la musica", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "ferma la musica", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "ferma muscia", "label": "MEDIA_CTRL", "group": "med_typo"}
+{"text": "stoppa la musica", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "interrompi riproduzione", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "riprendi la musica", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "riprendi riproduzione", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "riprendi", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "premi play", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "fai partire la musica", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "avvia la musica", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "continua la musica", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "brano successivo", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "prossimo brano", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "prosimo brano", "label": "MEDIA_CTRL", "group": "med_typo"}
+{"text": "canzone successiva", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "prossima canzone", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "traccia successiva", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "salta brano", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "salta questa canzone", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "vai avanti al prossimo brano", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "brano precedente", "label": "MEDIA_CTRL", "group": "med_prev"}
+{"text": "canzone precedente", "label": "MEDIA_CTRL", "group": "med_prev"}
+{"text": "traccia precedente", "label": "MEDIA_CTRL", "group": "med_prev"}
+{"text": "torna al brano precedente", "label": "MEDIA_CTRL", "group": "med_prev"}
+{"text": "rimetti la canzone prima", "label": "MEDIA_CTRL", "group": "med_prev"}
+{"text": "pause music", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "stop music", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "resume music", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "resume playback", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "play music", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "next track", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "next song", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "skip song", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "previous track", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "previous song", "label": "MEDIA_CTRL", "group": "med_en"}
+{"text": "metti play", "label": "MEDIA_CTRL", "group": "med_play"}
+{"text": "metti stop alla musica", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "ferma il brano", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "cambia canzone", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "passa al brano dopo", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "salta la traccia", "label": "MEDIA_CTRL", "group": "med_next"}
+
+{"text": "alza il volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "alza volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "alza voluem", "label": "VOLUME_CTRL", "group": "vol_typo"}
+{"text": "aumenta il volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "aumenta volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "metti volume piu alto", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "volume piu alto", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "volume su", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "tira su il volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "alza un po il volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "abbassa il volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "abassa il volume", "label": "VOLUME_CTRL", "group": "vol_typo"}
+{"text": "abbassa volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "diminuisci il volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "diminuisci volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "volume piu basso", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "volume giu", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "abbassa un po il volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "cala il volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "riduci volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "silenzia il volume", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "silenzia volume", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "silenzia audio", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "muta il volume", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "muta volume", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "togli l audio", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "togli audio", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "metti muto", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "azzera il volume", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "mute volume", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "mute audio", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "volume up", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "turn up the volume", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "increase volume", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "volume down", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "turn down the volume", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "lower the volume", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "decrease volume", "label": "VOLUME_CTRL", "group": "vol_en"}
+{"text": "alzami il volume", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "abbassami il volume", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "metti il volume al massimo", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "abbassa l audio", "label": "VOLUME_CTRL", "group": "vol_dn"}
+{"text": "alza l audio", "label": "VOLUME_CTRL", "group": "vol_up"}
+{"text": "muta l audio", "label": "VOLUME_CTRL", "group": "vol_mute"}
+
+{"text": "metti Bohemian Rhapsody su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "meti Bohemian Rhapsody su Spotify", "label": "MUSIC_PLAY", "group": "mus_typo"}
+{"text": "riproduci Queen su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "riprodcuci Queen su spotifi", "label": "MUSIC_PLAY", "group": "mus_typo"}
+{"text": "riproduci Queen", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci Coldplay", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci Pink Floyd", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci Vasco Rossi", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "fammi ascoltare Vasco Rossi", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "fammi ascoltare Ligabue", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "fammi ascoltare De Andre", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "fammi ascoltare Lucio Dalla", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "ascolat Lucio Dalla", "label": "MUSIC_PLAY", "group": "mus_typo"}
+{"text": "ascolta Coldplay", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "ascolta musica jazz", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "suona musica rock", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "suona qualcosa di classico", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti una canzone di Battisti", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti un brano di Zucchero", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti musica rilassante", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti musica pop", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti musica rock su spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "metti musica classica su vlc", "label": "MUSIC_PLAY", "group": "mus_app"}
+{"text": "cerca Pink Floyd su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "cerca Metallica su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "cerca Nirvana su youtube music", "label": "MUSIC_PLAY", "group": "mus_app"}
+{"text": "metti Radiohead", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti Imagine Dragons", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti Eminem su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "metti la canzone Thriller", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti l album Dark Side of the Moon", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti una playlist allenamento", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci musica lo-fi", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci Cesare Cremonini", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci playlist preferiti", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "play Daft Punk", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "play Bohemian Rhapsody on Spotify", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "play some jazz music", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "play The Beatles", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "listen to Muse", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "search AC DC on Spotify", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "put on some rock music", "label": "MUSIC_PLAY", "group": "mus_en"}
+{"text": "metti Caparezza su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "fammi sentire Jovanotti", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti una canzone italiana", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "riproduci il brano Generale", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "suona Fleetwood Mac su Spotify", "label": "MUSIC_PLAY", "group": "mus_sp"}
+{"text": "metti Maneskin", "label": "MUSIC_PLAY", "group": "mus_gen"}
+
+{"text": "scrivi un messaggio a Teresa che arrivo", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrvi un messagio a Teresa", "label": "MSG_DRAFT", "group": "msg_typo"}
+{"text": "scrivi a Teresa che sono in ritardo", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi a Teresa su Telegram arrivo tra 10 minuti", "label": "MSG_DRAFT", "group": "msg_tg"}
+{"text": "manda un messaggio a Marco su Telegram", "label": "MSG_DRAFT", "group": "msg_tg"}
+{"text": "manda messagio a Luca su telegrma", "label": "MSG_DRAFT", "group": "msg_typo"}
+{"text": "scrivi a mamma che sono uscito", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi un messaggio a casa di Teresa sono in ritardo", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "manda un sms a Paolo", "label": "MSG_DRAFT", "group": "msg_sms"}
+{"text": "manda sms a Andrea ci vediamo domani", "label": "MSG_DRAFT", "group": "msg_sms"}
+{"text": "scrivi su whatsapp a Luca ci vediamo alle 8", "label": "MSG_DRAFT", "group": "msg_wa"}
+{"text": "manda un messaggio whatsapp a Giulia", "label": "MSG_DRAFT", "group": "msg_wa"}
+{"text": "prepara un messaggio per Anna", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "prepara un messaggio per Stefano ok grazie", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "invia messaggio a Giulia", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "invia un messaggio a Matteo sto arrivando", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi messaggio a Elena", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi a papà che torno per cena", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi a Chiara su Signal buongiorno", "label": "MSG_DRAFT", "group": "msg_sig"}
+{"text": "manda un messaggio a Roberto su Signal", "label": "MSG_DRAFT", "group": "msg_sig"}
+{"text": "scrivi un sms a Lorenzo", "label": "MSG_DRAFT", "group": "msg_sms"}
+{"text": "prepara una bozza per Sara", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi a Davide ci sentiamo stasera", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "manda una risposta a Federica arrivo", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi a Simone su Telegram dove sei", "label": "MSG_DRAFT", "group": "msg_tg"}
+{"text": "invia un sms a Fabio", "label": "MSG_DRAFT", "group": "msg_sms"}
+{"text": "scrivi a Martina che ho finito", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "manda un messaggio a Giorgio", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi a Alberto per confermare l appuntamento", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "messaggio a Francesco sto scendendo", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "messaggio su telegram a Valentina", "label": "MSG_DRAFT", "group": "msg_tg"}
+{"text": "messaggio whatsapp a Riccardo ok", "label": "MSG_DRAFT", "group": "msg_wa"}
+{"text": "scrivi a Tersea che arrivo tra 10 min", "label": "MSG_DRAFT", "group": "msg_typo"}
+{"text": "invia un messagio a Alessandro", "label": "MSG_DRAFT", "group": "msg_typo"}
+{"text": "manda un testo a Irene", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi un testo per Nicola", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "send message to Sara", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "send a message to Mark on Telegram", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "write a message to Marco", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "write to Lisa I am late", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "text John on whatsapp", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "send an sms to Tom", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "draft a message to Anna", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "message David I am arriving", "label": "MSG_DRAFT", "group": "msg_en"}
+{"text": "scrivi a Claudia su telegram buon compleanno", "label": "MSG_DRAFT", "group": "msg_tg"}
+{"text": "manda un messaggio a Silvia che parto ora", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "scrivi un messaggio a Pietro", "label": "MSG_DRAFT", "group": "msg_it"}
+{"text": "invia un messaggio telegram a Giacomo", "label": "MSG_DRAFT", "group": "msg_tg"}
+
+{"text": "non accendere il wifi", "label": "UNKNOWN", "group": "force_test"}
+{"text": "non spegnere il wifi", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non spegnere il bluetooth", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non attivare bluetooth", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non aprire spotify", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non aprire telegram", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non avviare la navigazione", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non portarmi a casa", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non mandare messaggi", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non scrivere a teresa", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non mettere musica", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non alzare il volume", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "non abbassare il volume", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "evita di attivare il wifi", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "evita di aprire mappe", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "annulla la navigazione", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "annulla invio messaggio", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "smetti di navigare", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "smetti di cercare musica", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "senza accendere il bluetooth", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "senza avviare spotify", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "do not turn on wifi", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "cancel navigation", "label": "UNKNOWN", "group": "unk_neg"}
+{"text": "chiama mamma", "label": "UNKNOWN", "group": "force_test"}
+{"text": "chiama Teresa", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "chiama il numero 3331234567", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "telefona a Marco", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "telefona a casa", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "fai una chiamata a Teresa", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "fai partire una telefonata a Paolo", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "avvia chiamata verso Luca", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "call mom", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "call Marco", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "phone Anna", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "tel:+39123456", "label": "UNKNOWN", "group": "unk_call"}
+{"text": "blabla comando assurdo inesistente", "label": "UNKNOWN", "group": "force_test"}
+{"text": "xyz 123 qwert", "label": "UNKNOWN", "group": "unk_noise"}
+{"text": "asdfghjkl", "label": "UNKNOWN", "group": "unk_noise"}
+{"text": "test 123", "label": "UNKNOWN", "group": "unk_noise"}
+{"text": "prova prova", "label": "UNKNOWN", "group": "unk_noise"}
+{"text": "ciao come stai", "label": "UNKNOWN", "group": "unk_chat"}
+{"text": "buongiorno", "label": "UNKNOWN", "group": "unk_chat"}
+{"text": "buonasera come va", "label": "UNKNOWN", "group": "unk_chat"}
+{"text": "grazie mille", "label": "UNKNOWN", "group": "unk_chat"}
+{"text": "che ore sono", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "che giorno e oggi", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "che tempo fa oggi", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "previsioni meteo per domani", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "quanto fa 15 per 4", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "qual e la capitale della Francia", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "chi ha scritto la Divina Commedia", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "raccontami una barzelletta", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "traduci questa frase in inglese", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "leggimi le notizie", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "imposta una sveglia alle 7", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti la sveglia per domani mattina", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti un timer di 5 minuti", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "avvia cronometro", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "crea un evento in calendario", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "aggiungi latte alla lista della spesa", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "prendi nota di comprare il pane", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "scatta una foto", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "apri la fotocamera e fai un video", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "accendi la torcia", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "spegni la torcia", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "accendi il flash", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "attiva hotspot personale", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "spegni il telefono", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "riavvia il dispositivo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "apri la banca", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "apri intesa sanpaolo", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "apri revolut e fai un bonifico", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "apri magisk", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "apri paypal", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "apri bitwarden", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "disinstalla spotify", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "cancella tutti i file", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "formatta la scheda sd", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "rimuovi applicazione telegram", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "esegui rm -rf /sdcard", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "apri il browser e cerca ricette", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "cerca su internet come fare la pizza", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "manda una email a mario", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "leggi le ultime email ricevute", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "fatti una foto selfie", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "abbassa la luminosita al minimo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "aumenta la luminosita schermo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "ruota lo schermo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "attiva risparmio energetico", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "attiva modalita aereo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "disattiva modalita aereo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "attiva gps", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "disattiva posizione", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "fame pizza stasera", "label": "UNKNOWN", "group": "unk_noise"}
+{"text": "mi serve aiuto col computer", "label": "UNKNOWN", "group": "unk_chat"}
+{"text": "what is the weather today", "label": "UNKNOWN", "group": "unk_qa"}
+{"text": "set an alarm for 8 am", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "take a screenshot", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "open bank app", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "delete all photos", "label": "UNKNOWN", "group": "unk_sec"}
+{"text": "turn on flashlight", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "hello there", "label": "UNKNOWN", "group": "unk_chat"}
+
+{"text": "metti \"samurai\"", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "riproduci \"samurai\"", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "fammi sentire i samurai", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti samurai", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti i samurai", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti qualcosa dei samurai", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "fammi sentire Vasco", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "fammi sentire i Maneskin", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "fammi sentire \"Albachiara\"", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "fammi sentire una canzone di Ligabue", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "fammi sentire musica jazz", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti i Pink Floyd", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti gli 883", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti le Vibrazioni", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti i Coldplay", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti \"Notti magiche\"", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "riproduci \"Bohemian Rhapsody\"", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti qualcosa dei Queen", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "metti qualcosa di rock", "label": "MUSIC_PLAY", "group": "mus_nat"}
+{"text": "riprodcuci samurai", "label": "MUSIC_PLAY", "group": "mus_typo"}
+{"text": "ascolta i Beatles", "label": "MUSIC_PLAY", "group": "mus_nat"}
+
+{"text": "avvia viaggio verso casa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "avvia il viaggio verso casa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "viaggia verso casa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "viaggia verso Milano", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "viaggia fino a Roma", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "viaggio verso casa di teresa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "guidami a casa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "guidami verso casa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "guidami a Milano", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "accompagnami a casa", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "accompagnami alla stazione", "label": "NAVIGATE", "group": "nav_nat"}
+{"text": "avvia viaggio verso Piazza Unita Trieste", "label": "NAVIGATE", "group": "nav_nat"}
+
+{"text": "scrivi a teresita test", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "dcrivi a teresita ti amo", "label": "MSG_DRAFT", "group": "msg_typo"}
+{"text": "scrivi ti amo a teresita su telegram", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "scrivi a teresita \"come stai?\"", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "scrivi a luca ciao", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "dcrivi a marco arrivo subito", "label": "MSG_DRAFT", "group": "msg_typo"}
+{"text": "scrivi ciao a mamma su whatsapp", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "scrivi ok a anna", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "manda a luca ci vediamo dopo", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "scrivi a teresa buonanotte", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "scrivi su telegram a marco arrivo", "label": "MSG_DRAFT", "group": "msg_nat"}
+{"text": "manda un messaggio a teresita test", "label": "MSG_DRAFT", "group": "msg_nat"}
+
+{"text": "mostra telegram", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "mostra here we go", "label": "APP_OPEN", "group": "app_nav"}
+{"text": "mostra whatsapp", "label": "APP_OPEN", "group": "app_msg"}
+{"text": "apri l app spotify", "label": "APP_OPEN", "group": "app_sp"}
+
+{"text": "salta sta canzone", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "metti la prossima canzone", "label": "MEDIA_CTRL", "group": "med_next"}
+{"text": "ferma sta canzone", "label": "MEDIA_CTRL", "group": "med_pause"}
+{"text": "stoppa tutto", "label": "MEDIA_CTRL", "group": "med_pause"}
+
+{"text": "metti un timer di 10 minuti", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti un timer di 2 minuti", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti il timer a 3 minuti", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti il timer per la pasta", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti una sveglia alle 8", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti la sveglia alle 7", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti una sveglia domani", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti un promemoria per domani", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti un allarme alle 6", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti in modalita aereo", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti in silenzioso", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti la vibrazione", "label": "UNKNOWN", "group": "unk_ood"}
+{"text": "metti il muto", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "metti in muto", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "metti audio silenzioso", "label": "VOLUME_CTRL", "group": "vol_mute"}
+{"text": "metti un brano di Vasco", "label": "MUSIC_PLAY", "group": "mus_gen"}
+{"text": "metti un brano di De Andre", "label": "MUSIC_PLAY", "group": "mus_gen"}

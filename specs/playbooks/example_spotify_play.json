@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "spotify_search_and_play",
+  "name": "Spotify — Cerca e riproduci brano/artista (L0 deep link + L1 tap, EN+IT)",
+  "description": "Usa deep link L0 spotify:search:{{url:query}} (salta Home/Search Compose loading) e seleziona il primo risultato non editabile.",
+  "priority": 100,
+  "target_packages": ["com.spotify.music"],
+  "triggers": [
+    {
+      "regex": "^(?:riproduci|metti|suona|ascolta|play)\\s+(.+?)\\s+(?:su\\s+|on\\s+)?spotify$",
+      "slots": { "query": 1 }
+    },
+    {
+      "regex": "^spotify\\s+(?:riproduci|cerca|metti|play|search)\\s+(.+)$",
+      "slots": { "query": 1 }
+    }
+  ],
+  "requires_confirmation": false,
+  "max_steps": 4,
+  "launch": {
+    "type": "view_uri",
+    "package": "com.spotify.music",
+    "uri_template": "spotify:search:{{url:query}}",
+    "wait_ready_ms": 4000
+  },
+  "steps": [
+    {
+      "id": "tap_first_result",
+      "action": "tap",
+      "selectors": [
+        { "strategy": "desc_or_text", "text": "{{query}}", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "{{query}}", "match": "contains" },
+        {
+          "strategy": "class_context",
+          "class_name": "android.view.ViewGroup",
+          "clickable": true,
+          "parent_class_name": "androidx.recyclerview.widget.RecyclerView",
+          "index_in_parent": 0
+        },
+        { "strategy": "relative_bounds", "x_frac": 0.45, "y_frac": 0.28, "tolerance": 0.10 }
+      ],
+      "wait_event_ms": 1800,
+      "on_fail": "fallback_l2"
+    }
+  ]
+}

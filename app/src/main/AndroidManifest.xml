@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Isolamento offline garantito a livello OS: INTERNET esplicitamente rimosso anche da merge transitivi -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <queries>
+        <!-- Navigazione -->
+        <package android:name="com.here.app.maps" />
+        <package android:name="app.organicmaps" />
+        <package android:name="net.osmand.plus" />
+        <package android:name="net.osmand" />
+        <package android:name="com.generalmagic.magicearth" />
+        <package android:name="com.google.android.apps.maps" />
+        <package android:name="com.waze" />
+        <!-- Musica -->
+        <package android:name="com.spotify.music" />
+        <package android:name="com.google.android.apps.youtube.music" />
+        <package android:name="org.videolan.vlc" />
+        <package android:name="org.lineageos.twelve" />
+        <package android:name="com.maxmpz.audioplayer" />
+        <!-- Messaggi -->
+        <package android:name="org.telegram.messenger" />
+        <package android:name="org.telegram.messenger.web" />
+        <package android:name="org.thunderdog.challegram" />
+        <package android:name="tw.nekomimi.nekogram" />
+        <package android:name="com.whatsapp" />
+        <package android:name="com.whatsapp.w4b" />
+        <package android:name="org.thoughtcrime.securesms" />
+        <package android:name="com.android.messaging" />
+        <package android:name="com.google.android.apps.messaging" />
+        <package android:name="org.fossify.messages" />
+        <!-- Sistema / Privilegi -->
+        <package android:name="moe.shizuku.privileged.api" />
+
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="geo" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_MUSIC" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="audio/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_MESSAGING" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="smsto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="tg" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.settings.SETTINGS" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".AgentApp"
+        android:allowBackup="false"
+        android:icon="@drawable/ic_agent_tile"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OfflineAgent">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Dialog/Activity trasparente per conferma manuale obbligatoria (send message / call) -->
+        <activity
+            android:name=".ui.ConfirmActionActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:theme="@style/Theme.OfflineAgent.Dialog" />
+
+        <activity
+            android:name=".ui.AppAnalyzerActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".service.AgentForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse|microphone">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Local offline Android phone-use automation controller" />
+        </service>
+
+        <service
+            android:name=".accessibility.AgentAccessibilityService"
+            android:exported="false"
+            android:label="@string/accessibility_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <service
+            android:name=".tile.AgentTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_agent_tile"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+
+        <!-- Shizuku Binder Provider (richiesto da Shizuku 13.x: authorities=${applicationId}.shizuku) -->
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+
+        <!-- Shizuku UserService (processo privilegiato separato gestito da Shizuku 13.x) -->
+        <service
+            android:name=".shell.ShizukuShellService"
+            android:exported="true"
+            android:process=":shizuku_shell" />
+
+        <!-- Receiver protetto da permesso signature|development DUMP (accessibile solo da ADB shell/sistema, bloccato alle app terze) -->
+        <receiver
+            android:name=".service.AgentCommandReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.aiandroid.agent.ACTION_RUN_GOAL" />
+                <action android:name="com.aiandroid.agent.ACTION_STOP" />
+                <action android:name="com.aiandroid.agent.ACTION_DUMP_STATUS" />
+                <action android:name="com.aiandroid.agent.ACTION_DUMP_UI" />
+                <action android:name="com.aiandroid.agent.ACTION_UNLOAD_WORKER" />
+                <action android:name="com.aiandroid.agent.ACTION_WORKER_HEALTH" />
+                <action android:name="com.aiandroid.agent.ACTION_L15_SET_MODE" />
+                <action android:name="com.aiandroid.agent.ACTION_L15_EVAL" />
+                <action android:name="com.aiandroid.agent.ACTION_LIST_APPS" />
+                <action android:name="com.aiandroid.agent.ACTION_ANALYZE_APP" />
+                <action android:name="com.aiandroid.agent.ACTION_OVERLAY_TOGGLE" />
+                <action android:name="com.aiandroid.agent.ACTION_TEST_VOICE_WAV" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+</manifest>

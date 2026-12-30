@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline Agent</string>
+    <string name="accessibility_service_label">Offline Agent Controller</string>
+    <string name="accessibility_service_desc">Controllo UI locale completamente offline (zero permessi rete). Permette lettura albero UI e azioni automatiche con Kill Switch immediato.</string>
+    <string name="tile_label">Offline Agent</string>
+    <string name="notif_channel_name">Offline Agent Controller</string>
+    <string name="action_stop">STOP</string>
+    <string name="confirm_title">Conferma manuale obbligatoria</string>
+    <string name="confirm_allow">Conferma</string>
+    <string name="confirm_deny">Annulla</string>
+</resources>

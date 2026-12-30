@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aiandroid.local/schemas/app_map_v1.schema.json",
+  "title": "Android Offline Agent App Map v1",
+  "description": "Mappa deterministica offline delle schermate, nodi UI, archi di navigazione e capability L0 di una app Android target (generata da AppScanner/AppCrawler on-device).",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "package_name",
+    "app_label",
+    "version_code",
+    "last_update_time",
+    "captured_at",
+    "screen_size",
+    "l0_capabilities",
+    "screens",
+    "edges",
+    "blocked_nodes",
+    "notes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "package_name": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z0-9_]+)+$"
+    },
+    "app_label": { "type": "string", "minLength": 1 },
+    "version_code": { "type": "integer", "minimum": 0 },
+    "last_update_time": { "type": "integer", "minimum": 0 },
+    "captured_at": { "type": "string", "minLength": 10 },
+    "screen_size": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "integer", "minimum": 1 },
+        { "type": "integer", "minimum": 1 }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "l0_capabilities": { "$ref": "#/$defs/l0_capabilities" },
+    "screens": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/screen" }
+    },
+    "edges": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/edge" }
+    },
+    "blocked_nodes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/blocked_node" }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "LOGIN_WALL",
+          "OPAQUE_SURFACE",
+          "PERMISSION_DIALOG",
+          "MAX_SCREENS_REACHED",
+          "THERMAL_ABORT",
+          "STOPPED_BY_USER"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "bounds_rel": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      ],
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "l0_capabilities": {
+      "type": "object",
+      "required": ["exported_activities", "uri_schemes", "intent_actions"],
+      "additionalProperties": false,
+      "properties": {
+        "exported_activities": { "type": "array", "items": { "type": "string" } },
+        "uri_schemes": { "type": "array", "items": { "type": "string" } },
+        "intent_actions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "ui_node": {
+      "type": "object",
+      "required": [
+        "role",
+        "res_id",
+        "text",
+        "content_desc",
+        "class_name",
+        "clickable",
+        "editable",
+        "scrollable",
+        "enabled",
+        "bounds_rel"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "role": { "type": "string" },
+        "res_id": { "type": "string" },
+        "text": { "type": "string" },
+        "content_desc": { "type": "string" },
+        "class_name": { "type": "string" },
+        "clickable": { "type": "boolean" },
+        "editable": { "type": "boolean" },
+        "scrollable": { "type": "boolean" },
+        "enabled": { "type": "boolean" },
+        "bounds_rel": { "$ref": "#/$defs/bounds_rel" }
+      }
+    },
+    "screen": {
+      "type": "object",
+      "required": ["class_name", "opaque_markers", "pruned_dsl", "nodes"],
+      "additionalProperties": false,
+      "properties": {
+        "class_name": { "type": "string" },
+        "opaque_markers": { "type": "array", "items": { "type": "string" } },
+        "pruned_dsl": { "type": "string" },
+        "nodes": { "type": "array", "items": { "$ref": "#/$defs/ui_node" } }
+      }
+    },
+    "selector_hint": {
+      "type": "object",
+      "required": ["res_id", "text", "content_desc", "bounds_rel"],
+      "additionalProperties": false,
+      "properties": {
+        "res_id": { "type": "string" },
+        "text": { "type": "string" },
+        "content_desc": { "type": "string" },
+        "bounds_rel": { "$ref": "#/$defs/bounds_rel" }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": ["from_hash", "to_hash", "action", "selector_hint", "changed_package"],
+      "additionalProperties": false,
+      "properties": {
+        "from_hash": { "type": "string", "minLength": 1 },
+        "to_hash": { "type": "string", "minLength": 1 },
+        "action": { "enum": ["tap", "back"] },
+        "selector_hint": { "$ref": "#/$defs/selector_hint" },
+        "changed_package": { "type": "boolean" }
+      }
+    },
+    "blocked_node": {
+      "type": "object",
+      "required": ["ui_hash", "role", "res_id", "text", "content_desc", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "ui_hash": { "type": "string" },
+        "role": { "type": "string" },
+        "res_id": { "type": "string" },
+        "text": { "type": "string" },
+        "content_desc": { "type": "string" },
+        "reason": { "type": "string" }
+      }
+    },
+    "app_index": {
+      "type": "object",
+      "required": ["schema_version", "generated_at", "apps"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": { "const": 1 },
+        "generated_at": { "type": "string", "minLength": 10 },
+        "apps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "package_name",
+              "app_label",
+              "version_code",
+              "last_update_time",
+              "status",
+              "l0_capabilities",
+              "mapped_at"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "package_name": { "type": "string" },
+              "app_label": { "type": "string" },
+              "version_code": { "type": "integer", "minimum": 0 },
+              "last_update_time": { "type": "integer", "minimum": 0 },
+              "status": { "enum": ["NEW", "UP_TO_DATE", "UPDATED"] },
+              "l0_capabilities": { "$ref": "#/$defs/l0_capabilities" },
+              "mapped_at": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

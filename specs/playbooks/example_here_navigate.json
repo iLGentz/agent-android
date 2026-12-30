@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "here_wego_navigate",
+  "name": "HERE WeGo — Naviga verso destinazione (offline, EN+IT)",
+  "description": "Usa L0 geo: deep link verso com.here.app.maps (installata su SM-A515F) con fallback su search_text_field reale sopra mappa opaca.",
+  "priority": 100,
+  "target_packages": ["com.here.app.maps"],
+  "triggers": [
+    {
+      "regex": "^(?:naviga|portami|vai|indicazioni)(?:\\s+(?:verso|a|per|fino\\s+a))?\\s+(.+)$",
+      "slots": { "dest": 1 }
+    },
+    {
+      "regex": "^(?:navigate|directions)(?:\\s+to)?\\s+(.+)$",
+      "slots": { "dest": 1 }
+    }
+  ],
+  "requires_confirmation": false,
+  "max_steps": 5,
+  "launch": {
+    "type": "view_uri",
+    "package": "com.here.app.maps",
+    "uri_template": "geo:0,0?q={{url:dest}}",
+    "wait_ready_ms": 2500
+  },
+  "steps": [
+    {
+      "id": "tap_search_if_home",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "resource_id", "value": "search_text_field", "match": "suffix" },
+        { "strategy": "desc_or_text", "text": "Where to", "desc": "Search", "match": "contains" },
+        { "strategy": "desc_or_text", "text": "Dove vuoi andare", "desc": "Cerca", "match": "contains" },
+        {
+          "strategy": "class_context",
+          "class_name": "android.widget.EditText",
+          "editable": true
+        }
+      ],
+      "wait_event_ms": 1200,
+      "on_fail": "skip"
+    },
+    {
+      "id": "tap_directions_or_start",
+      "action": "tap",
+      "selectors": [
+        { "strategy": "desc_or_text", "text": "Directions", "desc": "Directions", "match": "contains" },
+        { "strategy": "desc_or_text", "text": "Indicazioni", "desc": "Indicazioni", "match": "contains" },
+        { "strategy": "desc_or_text", "text": "Start", "desc": "Start", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Avvia", "desc": "Avvia", "match": "exact" }
+      ],
+      "wait_event_ms": 2000,
+      "on_fail": "fallback_l2"
+    }
+  ]
+}

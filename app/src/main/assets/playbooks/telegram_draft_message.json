@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "telegram_draft_message",
+  "name": "Telegram — Apri chat e scrivi bozza (MAI invio)",
+  "description": "Apre Telegram ufficiale (org.telegram.messenger), torna alla lista chat se una chat è già aperta, trova il contatto via lista o Search Chats inline, e digita il testo nel campo Message con submit_enter=false senza mai toccare Invia.",
+  "priority": 110,
+  "target_packages": ["org.telegram.messenger"],
+  "triggers": [
+    {
+      "regex": "^(?:scrivi|manda|invia|prepara)\\s+(?:(?:un|una)\\s+)?(?:messaggio|sms|testo|bozza)\\s+(?:a|per)\\s+([A-Za-zÀ-ÿ0-9_]+)\\s+(?:che\\s+|:\\s*)?[\"'«“]?(.+?)[\"'»”]?\\s+(?:su|con|via)\\s+telegr(?:am|ma)$",
+      "slots": { "contact": 1, "body": 2 }
+    },
+    {
+      "regex": "^(?:scrivi|manda|invia|prepara)\\s+(?:(?:un|una)\\s+)?(?:messaggio|sms|testo|bozza)\\s+(?:a|per)\\s+([A-Za-zÀ-ÿ0-9_]+)(?:\\s+(?:su|con|via)\\s+telegr(?:am|ma))?$",
+      "slots": { "contact": 1 }
+    },
+    {
+      "regex": "^(?:scrivi|manda|invia|prepara)\\s+(?:(?:un|una)\\s+)?(?:messaggio|sms|testo|bozza)\\s+(?:a|per)\\s+([A-Za-zÀ-ÿ0-9_]+)\\s+(?:che\\s+|:\\s*)?[\"'«“]?(.+?)[\"'»”]?$",
+      "slots": { "contact": 1, "body": 2 }
+    },
+    {
+      "regex": "^scrivi\\s+a\\s+([A-Za-zÀ-ÿ0-9_]+)\\s+(?:che\\s+|:\\s*)?[\"'«“]?(.+?)[\"'»”]?\\s+(?:su|con|via)\\s+telegr(?:am|ma)$",
+      "slots": { "contact": 1, "body": 2 }
+    },
+    {
+      "regex": "^scrivi\\s+a\\s+([A-Za-zÀ-ÿ0-9_]+)(?:\\s+(?:su|con|via)\\s+telegr(?:am|ma))?$",
+      "slots": { "contact": 1 }
+    },
+    {
+      "regex": "^scrivi\\s+a\\s+([A-Za-zÀ-ÿ0-9_]+)\\s+(?:che\\s+|:\\s*)?[\"'«“]?(.+?)[\"'»”]?$",
+      "slots": { "contact": 1, "body": 2 }
+    }
+  ],
+  "requires_confirmation": false,
+  "max_steps": 8,
+  "launch": {
+    "type": "package",
+    "package": "org.telegram.messenger",
+    "wait_ready_ms": 3000
+  },
+  "steps": [
+    {
+      "id": "dismiss_contacts_prompt",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "desc_or_text", "text": "Not now", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Non ora", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Non adesso", "match": "exact" }
+      ],
+      "wait_event_ms": 600,
+      "on_fail": "skip"
+    },
+    {
+      "id": "exit_open_chat",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "desc_or_text", "desc": "Go back", "match": "exact" },
+        { "strategy": "desc_or_text", "desc": "Navigate up", "match": "exact" },
+        { "strategy": "desc_or_text", "desc": "Indietro", "match": "exact" }
+      ],
+      "wait_event_ms": 600,
+      "on_fail": "skip"
+    },
+    {
+      "id": "exit_nested_view",
+      "action": "tap",
+      "optional": true,
+      "selectors": [
+        { "strategy": "desc_or_text", "desc": "Go back", "match": "exact" },
+        { "strategy": "desc_or_text", "desc": "Navigate up", "match": "exact" },
+        { "strategy": "desc_or_text", "desc": "Indietro", "match": "exact" }
+      ],
+      "wait_event_ms": 500,
+      "on_fail": "skip"
+    },
+    {
+      "id": "tap_visible_chat",
+      "action": "tap",
+      "selectors": [
+        {
+          "strategy": "desc_or_text",
+          "text": "{{contact}}",
+          "desc": "{{contact}}",
+          "match": "fuzzy_tokens",
+          "min_y_frac": 0.20,
+          "max_y_frac": 0.96,
+          "exclude_texts": ["Search Chats", "Cerca chat", "Global search", "Ricerca globale", "@", "bot", "Telegram"]
+        }
+      ],
+      "wait_event_ms": 700,
+      "on_ok": "goto:type_draft_body",
+      "on_fail": "goto:type_search_contact"
+    },
+    {
+      "id": "type_search_contact",
+      "action": "type",
+      "text_template": "{{contact}}",
+      "submit_enter": false,
+      "selectors": [
+        { "strategy": "desc_or_text", "text": "Search Chats", "desc": "Search Chats", "match": "contains" },
+        { "strategy": "desc_or_text", "text": "Cerca chat", "desc": "Cerca chat", "match": "contains" },
+        { "strategy": "class_context", "class_name": "android.widget.EditText", "editable": true }
+      ],
+      "wait_event_ms": 1500,
+      "on_fail": "fallback_l2"
+    },
+    {
+      "id": "tap_search_result_chat",
+      "action": "tap",
+      "selectors": [
+        {
+          "strategy": "desc_or_text",
+          "text": "{{contact}}",
+          "desc": "{{contact}}",
+          "match": "fuzzy_tokens",
+          "min_y_frac": 0.14,
+          "max_y_frac": 0.42,
+          "exclude_texts": ["Global search", "Ricerca globale", "@", "bot", "Search Chats", "Cerca chat"]
+        }
+      ],
+      "wait_event_ms": 1800,
+      "on_fail": "fallback_l2"
+    },
+    {
+      "id": "type_draft_body",
+      "action": "type",
+      "optional": true,
+      "text_template": "{{body}}",
+      "submit_enter": false,
+      "selectors": [
+        { "strategy": "desc_or_text", "text": "Message", "match": "exact" },
+        { "strategy": "desc_or_text", "text": "Messaggio", "match": "exact" },
+        { "strategy": "class_context", "class_name": "android.widget.EditText", "editable": true }
+      ],
+      "wait_event_ms": 1000,
+      "on_ok": "done",
+      "on_fail": "fallback_l2"
+    }
+  ]
+}

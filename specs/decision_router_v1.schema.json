@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aiandroid.local/specs/decision_router_v1.schema.json",
+  "title": "L1.5 Decision Router Model Bundle v1 (Explicit Sparse Vocabulary)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "model_id",
+    "created_utc",
+    "labels",
+    "preprocessing",
+    "temperature",
+    "negation_guard_regex",
+    "thresholds",
+    "terms",
+    "idf",
+    "bias",
+    "sparse_weights",
+    "metrics"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_utc": {
+      "type": "string",
+      "minLength": 10
+    },
+    "labels": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "prefixItems": [
+        { "const": "NAVIGATE" },
+        { "const": "APP_OPEN" },
+        { "const": "SETTINGS_OPEN" },
+        { "const": "SETTINGS_TOGGLE" },
+        { "const": "MEDIA_CTRL" },
+        { "const": "VOLUME_CTRL" },
+        { "const": "MUSIC_PLAY" },
+        { "const": "MSG_DRAFT" },
+        { "const": "UNKNOWN" }
+      ],
+      "items": false
+    },
+    "preprocessing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lowercase",
+        "strip_accents_nfd",
+        "word_ngram_min",
+        "word_ngram_max",
+        "char_wb_ngram_min",
+        "char_wb_ngram_max",
+        "sublinear_tf",
+        "l2_normalize"
+      ],
+      "properties": {
+        "lowercase": { "const": true },
+        "strip_accents_nfd": { "const": true },
+        "word_ngram_min": { "type": "integer", "const": 1 },
+        "word_ngram_max": { "type": "integer", "const": 2 },
+        "char_wb_ngram_min": { "type": "integer", "const": 3 },
+        "char_wb_ngram_max": { "type": "integer", "const": 5 },
+        "sublinear_tf": { "const": true },
+        "l2_normalize": { "const": true }
+      }
+    },
+    "temperature": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "negation_guard_regex": {
+      "type": "string",
+      "minLength": 1
+    },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "NAVIGATE",
+        "APP_OPEN",
+        "SETTINGS_OPEN",
+        "SETTINGS_TOGGLE",
+        "MEDIA_CTRL",
+        "VOLUME_CTRL",
+        "MUSIC_PLAY",
+        "MSG_DRAFT"
+      ],
+      "patternProperties": {
+        "^(NAVIGATE|APP_OPEN|SETTINGS_OPEN|SETTINGS_TOGGLE|MEDIA_CTRL|VOLUME_CTRL|MUSIC_PLAY|MSG_DRAFT)$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min_prob", "min_margin"],
+          "properties": {
+            "min_prob": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "min_margin": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+          }
+        }
+      }
+    },
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3000,
+      "items": {
+        "type": "string",
+        "pattern": "^(w|c):.+"
+      }
+    },
+    "idf": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3000,
+      "items": { "type": "number", "exclusiveMinimum": 0 }
+    },
+    "bias": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": { "type": "number" }
+    },
+    "sparse_weights": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "prefixItems": [
+            { "type": "integer", "minimum": 0, "maximum": 2999 },
+            { "type": "number" }
+          ],
+          "items": false
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "n_train",
+        "n_val",
+        "n_test",
+        "vocab_size",
+        "nonzero_weights",
+        "accepted_precision",
+        "accepted_coverage",
+        "unknown_escalation_rate",
+        "macro_f1",
+        "json_bytes"
+      ],
+      "properties": {
+        "n_train": { "type": "integer", "minimum": 1 },
+        "n_val": { "type": "integer", "minimum": 1 },
+        "n_test": { "type": "integer", "minimum": 1 },
+        "vocab_size": { "type": "integer", "minimum": 1, "maximum": 3000 },
+        "nonzero_weights": { "type": "integer", "minimum": 1 },
+        "accepted_precision": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "accepted_coverage": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "unknown_escalation_rate": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "macro_f1": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "json_bytes": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

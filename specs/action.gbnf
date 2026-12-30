@@ -1,0 +1,75 @@
+# Grammatica GBNF rigida per output L2 (llama.cpp)
+# Versione schema: 1
+# Azioni consentite: tap, type, scroll, intent, back, done, fail
+# Progettata per minimizzare i token di decode (~13-32 token) su ARMv8.0-A (Exynos 9611)
+# e bloccare a livello di sampler URI non sicure, loop numerici e testo verboso.
+
+root ::= "{" (
+    tap-action |
+    type-action |
+    scroll-action |
+    intent-action |
+    back-action |
+    done-action |
+    fail-action
+  ) "}"
+
+# Entry point dedicato a mode="parse_intent" (UI vuota: solo intent L0 allowlistata o fail)
+intent-root ::= "{" (
+    intent-action |
+    fail-action
+  ) "}"
+
+tap-action ::=
+  "\"action\":\"tap\",\"target_id\":" pos-id ",\"reason_code\":" step-reason
+
+type-action ::=
+  "\"action\":\"type\",\"target_id\":" pos-id ",\"text\":" safe-text ",\"reason_code\":" step-reason
+
+scroll-action ::=
+  "\"action\":\"scroll\",\"target_id\":" nonneg-id ",\"text\":" scroll-dir ",\"reason_code\":" scroll-reason
+
+intent-action ::=
+  "\"action\":\"intent\",\"text\":" intent-uri ",\"reason_code\":\"USE_L0_INTENT\""
+
+back-action ::=
+  "\"action\":\"back\",\"reason_code\":\"NAV_BACK\""
+
+done-action ::=
+  "\"action\":\"done\",\"reason_code\":\"GOAL_ACHIEVED\""
+
+fail-action ::=
+  "\"action\":\"fail\",\"reason_code\":" fail-reason
+
+# ID nodo interattivo [1..99] (max 2 cifre: previene loop di cifre)
+pos-id    ::= [1-9] [0-9]?
+# 0 = scroll su root/viewport, oppure [1..99] su nodo SCR specifico
+nonneg-id ::= "0" | pos-id
+
+scroll-dir ::= "\"down\"" | "\"up\"" | "\"left\"" | "\"right\""
+
+# Allowlist stretta per intent L0/L1 emettibili da L2 (nessuna shell, nessun tel:/smsto:)
+intent-uri ::= "\"" (
+    "nav:" safe-char{1,120} |
+    "geo:" safe-char{1,120} |
+    "settings:" settings-key |
+    "media:" media-key |
+    "app:" app-key
+  ) "\""
+
+settings-key ::=
+  "wifi" | "bluetooth" | "location" | "sound" | "display" | "battery" | "airplane" | "dnd" | "apps" | "main"
+
+media-key ::=
+  "play" | "pause" | "toggle" | "next" | "prev" | "stop"
+
+app-key ::=
+  "music" | "nav" | "settings" | "messaging"
+
+# Stringa JSON single-line con supporto UTF-8 completo (accenti italiani inclusi), max 120 char
+safe-text ::= "\"" safe-char{1,120} "\""
+safe-char ::= [^"\\\x7F\x00-\x1F] | "\\" ["\\/]
+
+step-reason   ::= "\"MATCH_GOAL\"" | "\"ENTER_QUERY\"" | "\"DISMISS_POPUP\"" | "\"NAV_STEP\""
+scroll-reason ::= "\"SCROLL_SEARCH\"" | "\"SCROLL_MORE\""
+fail-reason   ::= "\"OPAQUE_SURFACE\"" | "\"BLOCKED_APP\"" | "\"NOT_FOUND\"" | "\"NEED_CONFIRM\"" | "\"STUCK\""
